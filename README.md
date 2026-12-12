@@ -1,2 +1,13 @@
-# makefun-restart-required-20261212
-make.fun bounty entry: Restart Required to Update: The Honest One-Line Popup
+# Restart
+
+[![make.fun bounty](https://make.fun/badge/u-bryanphan-restart-required-to-update-the-honest-one-38780de7.svg)](https://make.fun/bounty/u-bryanphan-restart-required-to-update-the-honest-one-38780de7)
+
+Entry for the make.fun bounty "Restart Required to Update: The Honest One-Line Popup".
+
+`main.py` writes one honest restart-popup line (at most 199 characters) to `/output/entry.txt`.
+
+Run: `python3 main.py`
+
+Build transcript: [transcript.md](transcript.md) · Run metadata: [makefun-run.json](makefun-run.json)
+
+License: MIT (see [LICENSE](LICENSE)).
