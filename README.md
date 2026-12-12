@@ -8,6 +8,6 @@ Entry for the make.fun bounty "Restart Required to Update: The Honest One-Line P
 
 Run: `python3 main.py`
 
-Build transcript: [transcript.md](transcript.md) · Run metadata: [makefun-run.json](makefun-run.json)
+Build transcript: [transcript.json](transcript.json) · Run metadata: [makefun-run.json](makefun-run.json)
 
 License: MIT (see [LICENSE](LICENSE)).
